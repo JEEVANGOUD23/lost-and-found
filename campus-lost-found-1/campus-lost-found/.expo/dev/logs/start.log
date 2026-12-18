@@ -1,0 +1,15 @@
+{"_e":"root:init","_t":1784862451459,"format":"v0-jsonl","version":"57.0.10"}
+{"_e":"env:mode","_t":1784862451460,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1784862451464,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1784862451806,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1784862452238,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"expo:dev-tools-plugin:load","_t":1784862454451,"plugins":[]}
+{"_e":"metro:instantiate","_t":1784862460097,"atlas":false,"workers":8,"host":"::","port":8081}
+{"_e":"root:init","_t":1784862484997,"format":"v0-jsonl","version":"57.0.10"}
+{"_e":"env:mode","_t":1784862484999,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1784862485004,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1784862485380,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1784862485801,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"expo:dev-tools-plugin:load","_t":1784862486180,"plugins":[]}
+{"_e":"metro:instantiate","_t":1784862491611,"atlas":false,"workers":8,"host":"::","port":8081}
+{"_e":"metro:client_log","_t":1784862508553,"level":"error","data":["Project is incompatible with this version of Expo Go\n\nThis project requires a newer version of Expo Go.\n\nHow to fix this error:\nDownload the latest version of Expo Go from the Play Store."]}

@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Campus Lost & Found",
+    "slug": "campus-lost-found",
+    "version": "54.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#2563eb"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "We need camera access so you can photograph found items.",
+        "NSPhotoLibraryUsageDescription": "We need photo library access so you can attach a photo of the found item."
+      }
+    },
+    "android": {
+      "permissions": ["CAMERA", "READ_EXTERNAL_STORAGE"],
+      "adaptiveIcon": {
+        "backgroundColor": "#2563eb"
+      }
+    }
+  }
+}

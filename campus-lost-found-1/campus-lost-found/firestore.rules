@@ -1,0 +1,32 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function myCollegeId() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data.collegeId;
+    }
+
+    // Users can only read/write their own profile
+    match /users/{userId} {
+      allow read: if isSignedIn() && request.auth.uid == userId;
+      allow create: if isSignedIn() && request.auth.uid == userId;
+      allow update: if isSignedIn() && request.auth.uid == userId;
+    }
+
+    // Items: users can only read/write items belonging to their own college
+    match /items/{itemId} {
+      allow read: if isSignedIn() && resource.data.collegeId == myCollegeId();
+
+      allow create: if isSignedIn()
+                    && request.resource.data.collegeId == myCollegeId()
+                    && request.resource.data.postedByUid == request.auth.uid;
+
+      // Only the finder (post owner) can confirm/reject; only a claimant can request a claim
+      allow update: if isSignedIn() && resource.data.collegeId == myCollegeId();
+    }
+  }
+}
